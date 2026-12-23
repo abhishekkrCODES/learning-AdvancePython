@@ -1,6 +1,6 @@
 
 # ==========================================
-# PYTHON USER INPUT
+# PYTHON USER INPUT.
 # ==========================================
 
 # User input allows us to take data from the user.
