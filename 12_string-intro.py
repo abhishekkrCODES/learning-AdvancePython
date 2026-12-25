@@ -6,6 +6,17 @@
 # A string is a sequence of characters enclosed
 # within single, double, or triple quotes.
 
+"""
+Characteristics of Strings:
+1. Strings are ordered (maintain sequence).
+2. Strings are immutable (cannot be changed after creation).
+3. Strings allow duplicate characters.
+4. Strings support indexing (positive and negative).
+5. Strings support slicing.
+6. Strings can contain letters, numbers and special characters.
+7. Strings are iterable (can be accessed using loops).
+"""
+
 
 # ==========================================
 # 1. CREATING STRINGS

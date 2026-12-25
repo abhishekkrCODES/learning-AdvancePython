@@ -3,6 +3,18 @@
 #          PYTHON LIST - ONE VIEW
 # ==========================================
 
+"""
+Characteristics of Lists:
+1. Lists are ordered.
+2. Lists are mutable (can be changed after creation).
+3. Lists allow duplicate elements.
+4. Lists support indexing (positive and negative).
+5. Lists support slicing.
+6. Lists can store different data types.
+7. Lists are iterable.
+8. Lists allow adding and removing elements.
+"""
+
 # 1. Creating a List
 fruits = ["Apple", "Banana", "Mango", "Orange"]
 print("Original List:", fruits)

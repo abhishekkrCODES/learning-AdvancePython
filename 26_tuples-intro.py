@@ -3,6 +3,19 @@
 #          PYTHON TUPLE - ONE VIEW
 # ==========================================
 
+"""
+Characteristics of Tuples:
+1. Tuples are ordered.
+2. Tuples are immutable (cannot be changed after creation).
+3. Tuples allow duplicate elements.
+4. Tuples support indexing (positive and negative).
+5. Tuples support slicing.
+6. Tuples can store different data types.
+7. Tuples are iterable.
+8. Tuples generally have fewer built-in methods than lists.
+
+"""
+
 # 1. Creating a Tuple
 fruits = ("Apple", "Banana", "Mango", "Orange")
 print("Original Tuple:", fruits)
